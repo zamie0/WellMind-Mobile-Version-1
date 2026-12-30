@@ -1,3 +1,0 @@
-com.zami.wellmind.test
-style WhiteBackgroundDialogTheme
-style WhiteBackgroundTheme
